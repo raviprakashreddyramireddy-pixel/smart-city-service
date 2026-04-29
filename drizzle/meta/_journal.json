@@ -1,0 +1,27 @@
+{
+  "version": "7",
+  "dialect": "mysql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "5",
+      "when": 1777229575022,
+      "tag": "0000_tiresome_marvel_apes",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "5",
+      "when": 1777229684828,
+      "tag": "0001_free_tiger_shark",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "5",
+      "when": 1777318805192,
+      "tag": "0002_pretty_mentor",
+      "breakpoints": true
+    }
+  ]
+}
